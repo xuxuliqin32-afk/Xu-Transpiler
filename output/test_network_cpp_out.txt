@@ -1,0 +1,58 @@
+=== 网络操作测试 ===
+1. 请求网页:
+{
+  "args": {
+    "n": "42", 
+    "test": "hello"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Host": "httpbin.org", 
+    "User-Agent": "curl/8.19.0", 
+    "X-Amzn-Trace-Id": "Root=1-6a34e83d-66f18b684df14e3a15e77892"
+  }, 
+  "origin": "119.13.157.162", 
+  "url": "https://httpbin.org/get?test=hello&n=42"
+}
+
+
+2. 获取状态码:
+200
+
+3. 下载文件:
+下载完成
+4. 解析 JSON:
+{
+  "args": {
+    "n": "42", 
+    "test": "hello"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Host": "httpbin.org", 
+    "User-Agent": "curl/8.19.0", 
+    "X-Amzn-Trace-Id": "Root=1-6a34e83d-66f18b684df14e3a15e77892"
+  }, 
+  "origin": "119.13.157.162", 
+  "url": "https://httpbin.org/get?test=hello&n=42"
+}
+
+
+5. 构建 URL:
+https://httpbin.org/get?name=xu&lang=zh
+{
+  "args": {
+    "lang": "zh", 
+    "name": "xu"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Host": "httpbin.org", 
+    "User-Agent": "curl/8.19.0", 
+    "X-Amzn-Trace-Id": "Root=1-6a34e841-34f2d2bf19e92fc10cc7da68"
+  }, 
+  "origin": "119.13.157.162", 
+  "url": "https://httpbin.org/get?name=xu&lang=zh"
+}
+
+=== 测试完成 ===

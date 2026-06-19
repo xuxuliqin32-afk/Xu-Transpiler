@@ -1,0 +1,59 @@
+# 文件操作测试 - 覆盖所有 8 条文件操作规则
+
+打印 ("=== 文件操作测试 ===")
+
+# 1. 创建文件并写入内容
+打印 ("1. 创建并写入文件")
+f = 打开文件 ("test_temp.txt", "w")
+写入文件 (f, "Hello, World!\n")
+写入文件 (f, "第二行内容\n")
+关闭文件 (f)
+打印 ("写入完成")
+
+# 2. 读取文件
+打印 ("2. 读取文件")
+f = 打开文件 ("test_temp.txt", "r")
+content = 读取文件 (f)
+打印 (content)
+关闭文件 (f)
+
+# 3. 追加内容
+打印 ("3. 追加内容")
+f = 打开文件 ("test_temp.txt", "a")
+追加文件 (f, "追加的第三行\n")
+关闭文件 (f)
+
+# 再次读取确认追加成功
+f = 打开文件 ("test_temp.txt", "r")
+content = 读取文件 (f)
+打印 (content)
+关闭文件 (f)
+
+# 4. 判断文件存在
+打印 ("4. 判断文件存在")
+exists = 判断文件存在 ("test_temp.txt")
+打印 (exists)
+
+# 5. 重命名文件
+打印 ("5. 重命名文件")
+重命名文件 ("test_temp.txt", "test_renamed.txt")
+
+# 验证重命名
+exists_renamed = 判断文件存在 ("test_renamed.txt")
+打印 (exists_renamed)
+exists_old = 判断文件存在 ("test_temp.txt")
+打印 (exists_old)
+
+# 读取重命名后的文件验证内容
+f = 打开文件 ("test_renamed.txt", "r")
+content = 读取文件 (f)
+打印 (content)
+关闭文件 (f)
+
+# 6. 删除文件
+打印 ("6. 删除文件")
+删除文件 ("test_renamed.txt")
+exists_after = 判断文件存在 ("test_renamed.txt")
+打印 (exists_after)
+
+打印 ("=== 测试完成 ===")

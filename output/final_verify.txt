@@ -1,0 +1,9 @@
+  Python hello         RC=0 (expect 0) PASS
+  Python if            RC=0 (expect 0) PASS
+  Python loop          RC=0 (expect 0) PASS
+  C++ gen hello        RC=0 (expect 0) PASS
+  C++ gen if           RC=0 (expect 0) PASS
+  C++ gen loop         RC=0 (expect 0) PASS
+  Error detect         RC=1 (expect 1) PASS
+
+All 7/7 passed: True

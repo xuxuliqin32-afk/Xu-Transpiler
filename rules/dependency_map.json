@@ -1,0 +1,10 @@
+{
+  "网络库": {
+    "cpp": "cpprestsdk",
+    "python": "requests"
+  },
+  "数据库": {
+    "cpp": "sqlite3",
+    "python": "sqlite3"
+  }
+}

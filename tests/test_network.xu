@@ -1,0 +1,38 @@
+# 网络操作测试 - 覆盖所有 5 条网络操作规则
+
+base = "https://httpbin.org"
+
+打印 ("=== 网络操作测试 ===")
+
+# 1. 请求网页
+打印 ("1. 请求网页:")
+url = 构建URL (base + "/get", "test=hello&n=42")
+html = 请求网页 (url)
+打印 (html)
+打印 ("")
+
+# 2. 获取状态码
+打印 ("2. 获取状态码:")
+code = 获取状态码 (url)
+打印 (code)
+打印 ("")
+
+# 3. 下载文件
+打印 ("3. 下载文件:")
+下载文件 (url, "output/network_test_download.txt")
+打印 ("下载完成")
+
+# 4. 解析 JSON
+打印 ("4. 解析 JSON:")
+data = 解析JSON (html)
+打印 (data)
+打印 ("")
+
+# 5. 构建 URL
+打印 ("5. 构建 URL:")
+new_url = 构建URL (base + "/get", "name=xu&lang=zh")
+打印 (new_url)
+html2 = 请求网页 (new_url)
+打印 (html2)
+
+打印 ("=== 测试完成 ===")

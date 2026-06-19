@@ -1,0 +1,46 @@
+=== 网络操作测试 ===
+1. 请求网页:
+{
+  "args": {
+    "n": "42", 
+    "test": "hello"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, br", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-6a34e823-5dc385781d3f4aca3b0d0cd4"
+  }, 
+  "origin": "119.13.157.162", 
+  "url": "https://httpbin.org/get?test=hello&n=42"
+}
+
+
+2. 获取状态码:
+200
+
+3. 下载文件:
+下载完成
+4. 解析 JSON:
+{'args': {'n': '42', 'test': 'hello'}, 'headers': {'Accept': '*/*', 'Accept-Encoding': 'gzip, deflate, br', 'Host': 'httpbin.org', 'User-Agent': 'python-requests/2.32.5', 'X-Amzn-Trace-Id': 'Root=1-6a34e823-5dc385781d3f4aca3b0d0cd4'}, 'origin': '119.13.157.162', 'url': 'https://httpbin.org/get?test=hello&n=42'}
+
+5. 构建 URL:
+https://httpbin.org/get?name=xu&lang=zh
+{
+  "args": {
+    "lang": "zh", 
+    "name": "xu"
+  }, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate, br", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-6a34e828-4bf6d00c4d4797a44b8aa2ff"
+  }, 
+  "origin": "119.13.157.162", 
+  "url": "https://httpbin.org/get?name=xu&lang=zh"
+}
+
+=== 测试完成 ===
